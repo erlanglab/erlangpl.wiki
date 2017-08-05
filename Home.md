@@ -27,4 +27,4 @@ Currently EPL has 5 main views:
  - System general information
  - Supervision hierarchy
  - Cluster view
- - Timetravel debugging (OTP compliant processes)Erlang Performance Lab is tool aiming to help developers locate issues with their distributed and paralel code.
+ - Timetravel debugging (OTP compliant processes)
