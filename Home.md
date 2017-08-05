@@ -25,6 +25,6 @@ It is very probable that your cookies don't match. You can set them manually usi
 
 Currently EPL has 5 main views:
  - System general information
- - Supervision hierarchy
+ - [Supervision Tree](https://github.com/erlanglab/erlangpl/wiki/Supervision-tree)
  - Cluster view
  - Timetravel debugging (OTP compliant processes)
