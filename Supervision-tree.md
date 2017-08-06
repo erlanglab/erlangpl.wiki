@@ -16,3 +16,7 @@ On the right side you have application list. You can filter applications that ar
 [[img/suptree-application.png|width=400px]]
 
 You can also click on the application you want to inspect. It will cause the view to focus on this application and select the root supervior.
+
+# Investigating the details
+
+Once you focus on a PID you can see more details about it.
