@@ -28,3 +28,4 @@ Currently EPL has 5 main views:
  - [Supervision Tree](https://github.com/erlanglab/erlangpl/wiki/Supervision-tree)
  - Cluster view
  - Timetravel debugging (OTP compliant processes)
+ - [ETS](https://github.com/erlanglab/erlangpl/wiki/ETS)
